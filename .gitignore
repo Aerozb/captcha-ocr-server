@@ -1,0 +1,24 @@
+.venv/
+venv/
+.local/
+.tmp/
+logs/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+*.log
+*.bak
+*.tmp
+.idea/
+.vscode/
+
+# Keep project collaboration entrypoints even with global ignore rules.
+!AGENTS.md
+!CLAUDE.md
